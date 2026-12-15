@@ -19,6 +19,106 @@
       "status": "2",
       "screen": "M B LUXE",
       "event": "ET00502386"
+    },
+    "ET00526392|INMB|76928|20261216|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "07:10 PM",
+      "date": "20261216",
+      "cat": "PICTURE  PERFECT",
+      "price": "1500.00",
+      "status": "0",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76928|20261216|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "07:10 PM",
+      "date": "20261216",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "1500.00",
+      "status": "1",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76928|20261216|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "07:10 PM",
+      "date": "20261216",
+      "cat": "PRIME ROWS",
+      "price": "1400.00",
+      "status": "1",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76928|20261216|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "07:10 PM",
+      "date": "20261216",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "1300.00",
+      "status": "2",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76928|20261216|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "07:10 PM",
+      "date": "20261216",
+      "cat": "CLASSIC ROWS",
+      "price": "1000.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76929|20261216|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "10:30 PM",
+      "date": "20261216",
+      "cat": "PICTURE  PERFECT",
+      "price": "1500.00",
+      "status": "0",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76929|20261216|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "10:30 PM",
+      "date": "20261216",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "1500.00",
+      "status": "0",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76929|20261216|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "10:30 PM",
+      "date": "20261216",
+      "cat": "PRIME ROWS",
+      "price": "1400.00",
+      "status": "1",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76929|20261216|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "10:30 PM",
+      "date": "20261216",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "1200.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|76929|20261216|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "10:30 PM",
+      "date": "20261216",
+      "cat": "CLASSIC ROWS",
+      "price": "1000.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
     }
   },
   "dates": {
@@ -42,6 +142,13 @@
     "ET00526327|20261123": "NOT_OPEN",
     "ET00526327|20261124": "NOT_OPEN",
     "ET00526327|20261125": "NOT_OPEN",
-    "ET00526327|20261126": "NOT_OPEN"
+    "ET00526327|20261126": "NOT_OPEN",
+    "ET00526392|20261216": "BOOKABLE",
+    "ET00526392|20261217": "AVAILABLE",
+    "ET00526392|20261218": "AVAILABLE",
+    "ET00526392|20261219": "AVAILABLE",
+    "ET00526392|20261220": "AVAILABLE",
+    "ET00526392|20261221": "AVAILABLE",
+    "ET00526392|20261222": "NOT_OPEN"
   }
 }
