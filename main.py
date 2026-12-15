@@ -309,16 +309,21 @@ def resolve_region(slug):
     return (key.upper()[:6], key, "0", "0", "")
 
 
-API_URL = "https://in.bookmyshow.com/api/movies-data/v4/showtimes-by-event/primary-dynamic"
+API_URL = "https://in.bookmyshow.com/api/movies-data/v5/showtimes-by-event/primary-dynamic"
 
 
 def fetch_bms(event_code, date_code, region_code, region_slug, lat, lon, geohash, movie_url, max_retries=2):
+    # The movie URL still determines the movie, city and default date.
+    # v5 uses etCodes="*" plus refEventCode instead of v4's eventCode.
+    referer = f"{movie_url.split('?', 1)[0]}?etCodes=*&language=english&refEventCode={event_code}"
     headers = {
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "en-US,en;q=0.9",
-        "Referer": movie_url,
+        "Referer": referer,
         "x-app-code": "WEB",
+        "x-platform-code": "WEB",
+        "x-platform": "WEB",
         "x-region-code": region_code,
         "x-region-slug": region_slug,
         "x-geohash": geohash,
@@ -327,12 +332,17 @@ def fetch_bms(event_code, date_code, region_code, region_slug, lat, lon, geohash
         "x-location-selection": "manual",
     }
     params = {
-        "eventCode": event_code,
+        "etCodes": "*",
         "dateCode": date_code or "",
         "isDesktop": "true",
         "regionCode": region_code,
         "xLocationShared": "false",
-        "lat": lat, "lon": lon,
+        "memberId": "",
+        "lsId": "",
+        "subCode": "",
+        "appCode": "WEB",
+        "language": "english",
+        "refEventCode": event_code,
     }
     for attempt in range(max_retries + 1):
         try:
@@ -420,7 +430,21 @@ def parse_dates(data):
     return dates
 
 
+def normalize_availability_status(value):
+    """Keep the existing numeric status codes while accepting v5 text labels."""
+    raw = str(value or "").strip()
+    if raw in AVAIL_STATUS_MAP:
+        return raw
+    return {
+        "SOLD OUT": "0",
+        "ALMOST FULL": "1",
+        "FILLING FAST": "2",
+        "AVAILABLE": "3",
+    }.get(raw.upper(), raw)
+
+
 def parse_shows(data):
+    """Parse v5 venue showtimes; keep a fallback for the older v4 shape."""
     shows = []
     for w in data.get("data", {}).get("showtimeWidgets", []):
         if w.get("type") != "groupList":
@@ -431,32 +455,86 @@ def parse_shows(data):
             for card in g.get("data", []):
                 if card.get("type") != "venue-card":
                     continue
+
                 addl = card.get("additionalData", {})
                 vname = addl.get("venueName", "Unknown")
                 vcode = addl.get("venueCode", "")
-                for st in card.get("showtimes", []):
+
+                # v5 nests showtimes inside format/language sections.
+                # v4 used a flat card["showtimes"] list.
+                entries = []
+                for section in card.get("showtimesSections", []):
+                    section_label = " ".join(
+                        str(component.get("text", "")).strip()
+                        for row in section.get("text", [])
+                        for component in row.get("components", [])
+                        if component.get("text")
+                    )
+                    entries.extend((st, section_label) for st in section.get("showtimes", []))
+                if not entries:
+                    entries = [(st, "") for st in card.get("showtimes", [])]
+
+                for st, section_label in entries:
                     sa = st.get("additionalData", {})
-                    date_code = str(sa.get("showDateCode", "") or sa.get("dateCode", "")).strip()
-                    if not date_code and re.match(r"^\d{8}", sa.get("cutOffDateTime", "")):
-                        date_code = sa["cutOffDateTime"][:8]
-                    screen_attr = (st.get("screenAttr", "") or sa.get("attributes", ""))
+                    date_code = str(
+                        sa.get("showDateCode", "") or sa.get("dateCode", "")
+                    ).strip()
+                    cutoff = str(sa.get("cutOffDateTime", ""))
+                    if not date_code and re.match(r"^\d{8}", cutoff):
+                        date_code = cutoff[:8]
+
+                    screen_attr = (
+                        st.get("screenAttr", "")
+                        or sa.get("attributes", "")
+                        or section_label
+                    )
                     show = ShowInfo(
                         venue_code=vcode,
                         venue_name=vname,
-                        session_id=sa.get("sessionId", ""),
+                        session_id=str(sa.get("sessionId", "")),
                         date_code=date_code,
-                        time=st.get("title", ""),
-                        time_code=sa.get("showTimeCode", ""),
+                        time=st.get("title", "") or sa.get("showTime", ""),
+                        time_code=str(sa.get("showTimeCode", "")),
                         screen_attr=screen_attr,
                     )
-                    for cat in sa.get("categories", []):
+
+                    # v5 seat categories are in customGestureCTA's bottom sheet.
+                    widgets = (
+                        st.get("customGestureCTA", {})
+                        .get("additionalData", {})
+                        .get("bottomSheetData", {})
+                        .get("widgets", [])
+                    )
+                    for widget in widgets:
+                        values = widget.get("variableData", {})
+                        seat_type = str(values.get("seatType", "")).strip()
+                        if seat_type:
+                            price = str(values.get("seatCost", "0")).replace("₹", "").strip()
+                            show.categories.append(CatInfo(
+                                name=seat_type,
+                                price=price or "0",
+                                status=normalize_availability_status(values.get("seatAvalibility", "")),
+                            ))
+
+                    # v4 fallback for category data.
+                    if not show.categories:
+                        for cat in sa.get("categories", []):
+                            show.categories.append(CatInfo(
+                                name=cat.get("priceDesc", ""),
+                                price=cat.get("curPrice", "0"),
+                                status=normalize_availability_status(cat.get("availStatus", "")),
+                            ))
+
+                    # If BMS only supplies a show-level status, still track the session.
+                    if not show.categories and sa.get("availStatus") is not None:
                         show.categories.append(CatInfo(
-                            name=cat.get("priceDesc", ""),
-                            price=cat.get("curPrice", "0"),
-                            status=str(cat.get("availStatus", "")),
+                            name="Showtime",
+                            price="0",
+                            status=normalize_availability_status(sa.get("availStatus", "")),
                         ))
+
                     if DEBUG:
-                        dbg(f"show venue={vname!r} time={st.get('title','')!r} "
+                        dbg(f"show venue={vname!r} time={show.time!r} "
                             f"screen_attr={screen_attr!r} date={date_code} "
                             f"cats={[c.name for c in show.categories]}")
                     shows.append(show)
