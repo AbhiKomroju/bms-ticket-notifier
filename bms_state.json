@@ -1,5 +1,626 @@
 {
-  "shows": {},
+  "shows": {
+    "ET00526392|ACKB|18163|20261225|MAJESTIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "MAJESTIC",
+      "price": "600.00",
+      "status": "2",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526392"
+    },
+    "ET00526392|ACKB|18163|20261225|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "GRAND",
+      "price": "500.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526392"
+    },
+    "ET00526392|ACKB|18163|20261225|CLASSIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "CLASSIC",
+      "price": "300.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77998|20261225|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261225",
+      "cat": "PICTURE  PERFECT",
+      "price": "360.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77998|20261225|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261225",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "360.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77998|20261225|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261225",
+      "cat": "PRIME ROWS",
+      "price": "330.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77998|20261225|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261225",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "300.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77998|20261225|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261225",
+      "cat": "CLASSIC ROWS",
+      "price": "280.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77999|20261225|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261225",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77999|20261225|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261225",
+      "cat": "PICTURE  PERFECT",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77999|20261225|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261225",
+      "cat": "PRIME ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77999|20261225|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261225",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "360.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|77999|20261225|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261225",
+      "cat": "CLASSIC ROWS",
+      "price": "340.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78000|20261225|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261225",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78000|20261225|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261225",
+      "cat": "PICTURE  PERFECT",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78000|20261225|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261225",
+      "cat": "PRIME ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78000|20261225|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261225",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "360.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78000|20261225|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261225",
+      "cat": "CLASSIC ROWS",
+      "price": "340.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78001|20261225|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78001|20261225|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "PICTURE  PERFECT",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78001|20261225|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "PRIME ROWS",
+      "price": "440.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78001|20261225|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "410.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78001|20261225|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261225",
+      "cat": "CLASSIC ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78002|20261225|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261225",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78002|20261225|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261225",
+      "cat": "PICTURE  PERFECT",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78002|20261225|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261225",
+      "cat": "PRIME ROWS",
+      "price": "440.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78002|20261225|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261225",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "410.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78002|20261225|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261225",
+      "cat": "CLASSIC ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|ACKB|18164|20261226|MAJESTIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "MAJESTIC",
+      "price": "600.00",
+      "status": "2",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526392"
+    },
+    "ET00526392|ACKB|18164|20261226|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "GRAND",
+      "price": "500.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526392"
+    },
+    "ET00526392|ACKB|18164|20261226|CLASSIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "CLASSIC",
+      "price": "300.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78013|20261226|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261226",
+      "cat": "PICTURE  PERFECT",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78013|20261226|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261226",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78013|20261226|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261226",
+      "cat": "PRIME ROWS",
+      "price": "360.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78013|20261226|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261226",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "330.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78013|20261226|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:20 AM",
+      "date": "20261226",
+      "cat": "CLASSIC ROWS",
+      "price": "310.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78014|20261226|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261226",
+      "cat": "PICTURE  PERFECT",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78014|20261226|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261226",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78014|20261226|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261226",
+      "cat": "PRIME ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78014|20261226|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261226",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "360.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78014|20261226|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "12:25 PM",
+      "date": "20261226",
+      "cat": "CLASSIC ROWS",
+      "price": "340.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78015|20261226|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261226",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78015|20261226|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261226",
+      "cat": "PICTURE  PERFECT",
+      "price": "420.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78015|20261226|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261226",
+      "cat": "PRIME ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78015|20261226|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261226",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "360.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78015|20261226|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "03:30 PM",
+      "date": "20261226",
+      "cat": "CLASSIC ROWS",
+      "price": "340.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78016|20261226|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78016|20261226|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "PICTURE  PERFECT",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78016|20261226|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "PRIME ROWS",
+      "price": "440.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78016|20261226|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "410.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78016|20261226|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "06:35 PM",
+      "date": "20261226",
+      "cat": "CLASSIC ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78017|20261226|PICTURE  PERFECT": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261226",
+      "cat": "PICTURE  PERFECT",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78017|20261226|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261226",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "470.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78017|20261226|PRIME ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261226",
+      "cat": "PRIME ROWS",
+      "price": "440.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78017|20261226|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261226",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "410.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526392|INMB|78017|20261226|CLASSIC ROWS": {
+      "venue": "INOX: Mantri Square, Malleshwaram",
+      "time": "09:40 PM",
+      "date": "20261226",
+      "cat": "CLASSIC ROWS",
+      "price": "390.00",
+      "status": "3",
+      "screen": "IMAX",
+      "event": "ET00526392"
+    },
+    "ET00526287|ACKB|18119|20261225|MAJESTIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "11:00 AM",
+      "date": "20261225",
+      "cat": "MAJESTIC",
+      "price": "600.00",
+      "status": "1",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18119|20261225|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "11:00 AM",
+      "date": "20261225",
+      "cat": "GRAND",
+      "price": "500.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18119|20261225|CLASSIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "11:00 AM",
+      "date": "20261225",
+      "cat": "CLASSIC",
+      "price": "300.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18140|20261226|MAJESTIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "11:00 AM",
+      "date": "20261226",
+      "cat": "MAJESTIC",
+      "price": "600.00",
+      "status": "2",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18140|20261226|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "11:00 AM",
+      "date": "20261226",
+      "cat": "GRAND",
+      "price": "500.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18140|20261226|CLASSIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "11:00 AM",
+      "date": "20261226",
+      "cat": "CLASSIC",
+      "price": "300.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    }
+  },
   "dates": {
     "ET00526392|20261216": "BOOKABLE",
     "ET00526392|20261217": "BOOKABLE",
@@ -25,8 +646,10 @@
     "ET00526287|20261227": "AVAILABLE",
     "ET00526392|20261227": "AVAILABLE",
     "ET00526392|20261228": "NOT_OPEN",
-    "ET00526287|20261228": "NOT_OPEN",
+    "ET00526287|20261228": "AVAILABLE",
     "ET00526392|20261229": "NOT_OPEN",
-    "ET00526287|20261229": "NOT_OPEN"
+    "ET00526287|20261229": "AVAILABLE",
+    "ET00526287|20261230": "AVAILABLE",
+    "ET00526287|20261231": "AVAILABLE"
   }
 }
