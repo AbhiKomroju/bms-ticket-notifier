@@ -6,7 +6,7 @@
       "date": "20261225",
       "cat": "MAJESTIC",
       "price": "600.00",
-      "status": "2",
+      "status": "1",
       "screen": "DOLBY CINEMAS",
       "event": "ET00526392"
     },
@@ -35,8 +35,8 @@
       "time": "09:20 AM",
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
-      "price": "360.00",
-      "status": "3",
+      "price": "420.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -95,8 +95,8 @@
       "time": "12:25 PM",
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
-      "price": "420.00",
-      "status": "3",
+      "price": "470.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -145,8 +145,8 @@
       "time": "03:30 PM",
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
-      "price": "420.00",
-      "status": "3",
+      "price": "470.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -425,7 +425,7 @@
       "time": "03:30 PM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "420.00",
+      "price": "440.00",
       "status": "3",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -566,7 +566,7 @@
       "date": "20261225",
       "cat": "MAJESTIC",
       "price": "600.00",
-      "status": "1",
+      "status": "0",
       "screen": "DOLBY CINEMAS",
       "event": "ET00526287"
     },
@@ -576,7 +576,7 @@
       "date": "20261225",
       "cat": "GRAND",
       "price": "500.00",
-      "status": "3",
+      "status": "2",
       "screen": "DOLBY CINEMAS",
       "event": "ET00526287"
     },
@@ -596,7 +596,7 @@
       "date": "20261226",
       "cat": "MAJESTIC",
       "price": "600.00",
-      "status": "2",
+      "status": "0",
       "screen": "DOLBY CINEMAS",
       "event": "ET00526287"
     },
@@ -650,6 +650,7 @@
     "ET00526392|20261229": "NOT_OPEN",
     "ET00526287|20261229": "AVAILABLE",
     "ET00526287|20261230": "AVAILABLE",
-    "ET00526287|20261231": "AVAILABLE"
+    "ET00526287|20261231": "AVAILABLE",
+    "ET00526392|20261230": "NOT_OPEN"
   }
 }
