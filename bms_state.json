@@ -56,7 +56,7 @@
       "date": "20261225",
       "cat": "PRIME ROWS",
       "price": "390.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -106,7 +106,7 @@
       "date": "20261225",
       "cat": "PRIME ROWS",
       "price": "440.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -146,7 +146,7 @@
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
       "price": "470.00",
-      "status": "1",
+      "status": "0",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -156,7 +156,7 @@
       "date": "20261225",
       "cat": "PRIME ROWS",
       "price": "440.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -165,7 +165,7 @@
       "time": "03:30 PM",
       "date": "20261225",
       "cat": "CLASSIC PLUS ROWS",
-      "price": "360.00",
+      "price": "380.00",
       "status": "3",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -205,8 +205,8 @@
       "time": "06:35 PM",
       "date": "20261225",
       "cat": "PRIME ROWS",
-      "price": "440.00",
-      "status": "3",
+      "price": "500.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -246,7 +246,7 @@
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
       "price": "530.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -315,7 +315,7 @@
       "time": "09:20 AM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "420.00",
+      "price": "440.00",
       "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -385,8 +385,8 @@
       "time": "12:25 PM",
       "date": "20261226",
       "cat": "PRIME ROWS",
-      "price": "390.00",
-      "status": "3",
+      "price": "410.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -415,7 +415,7 @@
       "time": "03:30 PM",
       "date": "20261226",
       "cat": "EXTRA LEGROOM ROWS",
-      "price": "420.00",
+      "price": "470.00",
       "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -435,7 +435,7 @@
       "time": "03:30 PM",
       "date": "20261226",
       "cat": "PRIME ROWS",
-      "price": "410.00",
+      "price": "440.00",
       "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -711,6 +711,7 @@
     "ET00526287|20261229": "AVAILABLE",
     "ET00526287|20261230": "AVAILABLE",
     "ET00526287|20261231": "AVAILABLE",
-    "ET00526392|20261230": "NOT_OPEN"
+    "ET00526392|20261230": "NOT_OPEN",
+    "ET00526392|20261231": "NOT_OPEN"
   }
 }
