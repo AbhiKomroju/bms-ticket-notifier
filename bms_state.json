@@ -36,7 +36,7 @@
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
       "price": "420.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -56,7 +56,7 @@
       "date": "20261225",
       "cat": "PRIME ROWS",
       "price": "330.00",
-      "status": "3",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -96,7 +96,7 @@
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
       "price": "470.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -195,7 +195,7 @@
       "time": "06:35 PM",
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
-      "price": "470.00",
+      "price": "500.00",
       "status": "3",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -365,8 +365,8 @@
       "time": "12:25 PM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "420.00",
-      "status": "3",
+      "price": "440.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -425,8 +425,8 @@
       "time": "03:30 PM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "440.00",
-      "status": "3",
+      "price": "470.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -475,7 +475,7 @@
       "time": "06:35 PM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "470.00",
+      "price": "500.00",
       "status": "3",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -613,6 +613,66 @@
     "ET00526287|ACKB|18140|20261226|CLASSIC": {
       "venue": "AMB Cinemas Kapali: Bengaluru",
       "time": "11:00 AM",
+      "date": "20261226",
+      "cat": "CLASSIC",
+      "price": "300.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18167|20261225|MAJESTIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "07:30 AM",
+      "date": "20261225",
+      "cat": "MAJESTIC",
+      "price": "600.00",
+      "status": "2",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18167|20261225|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "07:30 AM",
+      "date": "20261225",
+      "cat": "GRAND",
+      "price": "500.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18167|20261225|CLASSIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "07:30 AM",
+      "date": "20261225",
+      "cat": "CLASSIC",
+      "price": "300.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18173|20261226|MAJESTIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "07:30 AM",
+      "date": "20261226",
+      "cat": "MAJESTIC",
+      "price": "600.00",
+      "status": "2",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18173|20261226|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "07:30 AM",
+      "date": "20261226",
+      "cat": "GRAND",
+      "price": "500.00",
+      "status": "3",
+      "screen": "DOLBY CINEMAS",
+      "event": "ET00526287"
+    },
+    "ET00526287|ACKB|18173|20261226|CLASSIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "07:30 AM",
       "date": "20261226",
       "cat": "CLASSIC",
       "price": "300.00",
