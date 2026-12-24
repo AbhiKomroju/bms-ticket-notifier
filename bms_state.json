@@ -45,8 +45,8 @@
       "time": "09:20 AM",
       "date": "20261225",
       "cat": "EXTRA LEGROOM ROWS",
-      "price": "360.00",
-      "status": "3",
+      "price": "420.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -55,7 +55,7 @@
       "time": "09:20 AM",
       "date": "20261225",
       "cat": "PRIME ROWS",
-      "price": "330.00",
+      "price": "390.00",
       "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -65,7 +65,7 @@
       "time": "09:20 AM",
       "date": "20261225",
       "cat": "CLASSIC PLUS ROWS",
-      "price": "300.00",
+      "price": "330.00",
       "status": "3",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -85,8 +85,8 @@
       "time": "12:25 PM",
       "date": "20261225",
       "cat": "EXTRA LEGROOM ROWS",
-      "price": "420.00",
-      "status": "3",
+      "price": "470.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -96,7 +96,7 @@
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
       "price": "470.00",
-      "status": "1",
+      "status": "0",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -105,8 +105,8 @@
       "time": "12:25 PM",
       "date": "20261225",
       "cat": "PRIME ROWS",
-      "price": "390.00",
-      "status": "3",
+      "price": "440.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -135,8 +135,8 @@
       "time": "03:30 PM",
       "date": "20261225",
       "cat": "EXTRA LEGROOM ROWS",
-      "price": "420.00",
-      "status": "3",
+      "price": "470.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -146,7 +146,7 @@
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
       "price": "470.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -155,8 +155,8 @@
       "time": "03:30 PM",
       "date": "20261225",
       "cat": "PRIME ROWS",
-      "price": "390.00",
-      "status": "3",
+      "price": "440.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -185,8 +185,8 @@
       "time": "06:35 PM",
       "date": "20261225",
       "cat": "EXTRA LEGROOM ROWS",
-      "price": "470.00",
-      "status": "3",
+      "price": "530.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -195,8 +195,8 @@
       "time": "06:35 PM",
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
-      "price": "500.00",
-      "status": "3",
+      "price": "530.00",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -245,8 +245,8 @@
       "time": "09:40 PM",
       "date": "20261225",
       "cat": "PICTURE  PERFECT",
-      "price": "470.00",
-      "status": "3",
+      "price": "530.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -286,7 +286,7 @@
       "date": "20261226",
       "cat": "MAJESTIC",
       "price": "600.00",
-      "status": "2",
+      "status": "1",
       "screen": "DOLBY CINEMAS",
       "event": "ET00526392"
     },
@@ -315,8 +315,8 @@
       "time": "09:20 AM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "390.00",
-      "status": "3",
+      "price": "420.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -365,7 +365,7 @@
       "time": "12:25 PM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "440.00",
+      "price": "470.00",
       "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -416,7 +416,7 @@
       "date": "20261226",
       "cat": "EXTRA LEGROOM ROWS",
       "price": "420.00",
-      "status": "3",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -426,7 +426,7 @@
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
       "price": "470.00",
-      "status": "2",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -435,8 +435,8 @@
       "time": "03:30 PM",
       "date": "20261226",
       "cat": "PRIME ROWS",
-      "price": "390.00",
-      "status": "3",
+      "price": "410.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -475,8 +475,8 @@
       "time": "06:35 PM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "500.00",
-      "status": "3",
+      "price": "530.00",
+      "status": "2",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -515,7 +515,7 @@
       "time": "09:40 PM",
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
-      "price": "470.00",
+      "price": "500.00",
       "status": "3",
       "screen": "IMAX",
       "event": "ET00526392"
@@ -606,7 +606,7 @@
       "date": "20261226",
       "cat": "GRAND",
       "price": "500.00",
-      "status": "3",
+      "status": "2",
       "screen": "DOLBY CINEMAS",
       "event": "ET00526287"
     },
@@ -626,7 +626,7 @@
       "date": "20261225",
       "cat": "MAJESTIC",
       "price": "600.00",
-      "status": "2",
+      "status": "1",
       "screen": "DOLBY CINEMAS",
       "event": "ET00526287"
     },
