@@ -316,7 +316,7 @@
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
       "price": "440.00",
-      "status": "1",
+      "status": "0",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -366,7 +366,7 @@
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
       "price": "470.00",
-      "status": "0",
+      "status": "1",
       "screen": "IMAX",
       "event": "ET00526392"
     },
@@ -426,7 +426,7 @@
       "date": "20261226",
       "cat": "PICTURE  PERFECT",
       "price": "470.00",
-      "status": "1",
+      "status": "0",
       "screen": "IMAX",
       "event": "ET00526392"
     },
